@@ -5,21 +5,21 @@
 class Perles < Formula
   desc "Terminal-based kanban board for beads issue tracking"
   homepage "https://github.com/zjrosen/perles"
-  version "0.9.2"
+  version "0.9.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/zjrosen/perles/releases/download/v0.9.2/perles_0.9.2_darwin_amd64.tar.gz"
-      sha256 "007b390b7c5e6d9439a07cfc96613f0dbcf9e17c53002bb92d1251f6ee633d01"
+      url "https://github.com/zjrosen/perles/releases/download/v0.9.3/perles_0.9.3_darwin_amd64.tar.gz"
+      sha256 "aa6686833973c6a07bcc277fae0cd65a4e1af1ebbc39c030d245018f59b1b52a"
 
       define_method(:install) do
         bin.install "perles"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/zjrosen/perles/releases/download/v0.9.2/perles_0.9.2_darwin_arm64.tar.gz"
-      sha256 "c47bb643d8b997dd6f9b079ad46b3d053830a4949016cd934f47163960b2f9ed"
+      url "https://github.com/zjrosen/perles/releases/download/v0.9.3/perles_0.9.3_darwin_arm64.tar.gz"
+      sha256 "9797069c7a39efe3e0ca5299373e540d95aa62b087f88255d4dd3d729bfb5bc0"
 
       define_method(:install) do
         bin.install "perles"
@@ -29,15 +29,15 @@ class Perles < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/zjrosen/perles/releases/download/v0.9.2/perles_0.9.2_linux_amd64.tar.gz"
-      sha256 "95f76dfbddb499bca985f7731563ee2e2df7a555940c133b98b312df8017f0ba"
+      url "https://github.com/zjrosen/perles/releases/download/v0.9.3/perles_0.9.3_linux_amd64.tar.gz"
+      sha256 "88781744cf8c28d99892c2d013703fb684b92ed9fdb3221ed37ac042898618e0"
       define_method(:install) do
         bin.install "perles"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/zjrosen/perles/releases/download/v0.9.2/perles_0.9.2_linux_arm64.tar.gz"
-      sha256 "9b424497cda1011dede4ef8ed551a9e8588e5e2f6d25265873c1187321833382"
+      url "https://github.com/zjrosen/perles/releases/download/v0.9.3/perles_0.9.3_linux_arm64.tar.gz"
+      sha256 "3c4dab71ca3925ae9e41f7b307d1df12db40bb68eccdcccb9f1fcab5c1798f22"
       define_method(:install) do
         bin.install "perles"
       end
